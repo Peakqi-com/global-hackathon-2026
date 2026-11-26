@@ -1,0 +1,582 @@
+[
+  {
+    "id": "ai-api-aistudio-google-com",
+    "name": "Google AI Studio（Gemini API）",
+    "provider": "Google",
+    "category": "ai-api",
+    "url": "https://aistudio.google.com/",
+    "description": "瀏覽器內試用 Gemini 模型並取得 API 金鑰，提供有用量限制的免費層。",
+    "cost": "免費額度",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "ai-api-github-com-marketplace-models",
+    "name": "GitHub Models",
+    "provider": "GitHub",
+    "category": "ai-api",
+    "url": "https://github.com/marketplace/models",
+    "description": "在 GitHub 內比較、試用多家模型，適合原型與 hackathon 階段。",
+    "cost": "免費額度",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "ai-api-console-groq-com",
+    "name": "Groq Cloud",
+    "provider": "Groq",
+    "category": "ai-api",
+    "url": "https://console.groq.com/",
+    "description": "低延遲推論服務，提供開發者免費層，適合即時互動 demo。",
+    "cost": "免費額度",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "ai-api-developers-cloudflare-com-workers-ai",
+    "name": "Cloudflare Workers AI",
+    "provider": "Cloudflare",
+    "category": "ai-api",
+    "url": "https://developers.cloudflare.com/workers-ai/",
+    "description": "在邊緣網路執行開源模型，附每日免費用量。",
+    "cost": "免費額度",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "ai-api-huggingface-co-docs-inference-providers",
+    "name": "Hugging Face Inference Providers",
+    "provider": "Hugging Face",
+    "category": "ai-api",
+    "url": "https://huggingface.co/docs/inference-providers",
+    "description": "用同一組 API 呼叫多家推論供應商的開源模型。",
+    "cost": "免費額度",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "cloud-aws-amazon-com-startups-credits",
+    "name": "AWS Activate",
+    "provider": "Amazon Web Services",
+    "category": "cloud",
+    "url": "https://aws.amazon.com/startups/credits",
+    "description": "新創可申請 AWS 雲端抵用金、技術支援與訓練資源。",
+    "cost": "申請制",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "cloud-cloud-google-com-startup",
+    "name": "Google for Startups Cloud Program",
+    "provider": "Google Cloud",
+    "category": "cloud",
+    "url": "https://cloud.google.com/startup",
+    "description": "早期新創可申請 Google Cloud 與 Firebase 抵用金。",
+    "cost": "申請制",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "cloud-microsoft-com-en-us-startups",
+    "name": "Microsoft for Startups",
+    "provider": "Microsoft",
+    "category": "cloud",
+    "url": "https://www.microsoft.com/en-us/startups",
+    "description": "提供 Azure 抵用金、開發工具與技術顧問資源。",
+    "cost": "申請制",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "cloud-nvidia-com-en-us-startups",
+    "name": "NVIDIA Inception",
+    "provider": "NVIDIA",
+    "category": "cloud",
+    "url": "https://www.nvidia.com/en-us/startups/",
+    "description": "AI 新創計畫，提供技術資源、訓練折扣與生態系連結。",
+    "cost": "申請制",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "cloud-digitalocean-com-hatch",
+    "name": "DigitalOcean Hatch",
+    "provider": "DigitalOcean",
+    "category": "cloud",
+    "url": "https://www.digitalocean.com/hatch",
+    "description": "早期新創的雲端抵用金與支援方案。",
+    "cost": "申請制",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "accelerator-ycombinator-com",
+    "name": "Y Combinator",
+    "provider": "Y Combinator",
+    "category": "accelerator",
+    "url": "https://www.ycombinator.com/",
+    "description": "全球最具代表性的種子期加速器，每年多梯次招募。",
+    "cost": "申請制",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "accelerator-techstars-com",
+    "name": "Techstars",
+    "provider": "Techstars",
+    "category": "accelerator",
+    "url": "https://www.techstars.com/",
+    "description": "遍布多國城市的加速器網絡，依產業與地區分梯。",
+    "cost": "申請制",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "accelerator-startup-google-com-programs-accelerator",
+    "name": "Google for Startups Accelerator",
+    "provider": "Google",
+    "category": "accelerator",
+    "url": "https://startup.google.com/programs/accelerator/",
+    "description": "Google 依區域與主題開設的免股權加速器。",
+    "cost": "申請制",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "accelerator-antler-co",
+    "name": "Antler",
+    "provider": "Antler",
+    "category": "accelerator",
+    "url": "https://www.antler.co/",
+    "description": "從找共同創辦人開始的早期投資與孵化計畫。",
+    "cost": "申請制",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "accelerator-appworks-tw",
+    "name": "AppWorks Accelerator",
+    "provider": "AppWorks",
+    "category": "accelerator",
+    "url": "https://appworks.tw/",
+    "description": "台灣與東南亞的創業加速器，聚焦 AI 與 Web3。",
+    "cost": "申請制",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "community-gdg-community-dev",
+    "name": "Google Developer Groups",
+    "provider": "Google",
+    "category": "community",
+    "url": "https://gdg.community.dev/",
+    "description": "全球城市與校園的 Google 開發者社群，定期舉辦技術活動。",
+    "cost": "免費",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "community-dev-to",
+    "name": "DEV Community",
+    "provider": "DEV",
+    "category": "community",
+    "url": "https://dev.to/",
+    "description": "開發者寫作與交流平台，常有線上挑戰賽。",
+    "cost": "免費",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "community-huggingface-co",
+    "name": "Hugging Face Hub",
+    "provider": "Hugging Face",
+    "category": "community",
+    "url": "https://huggingface.co/",
+    "description": "開源模型、資料集與 Spaces 的全球社群。",
+    "cost": "免費",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "community-stackoverflow-com",
+    "name": "Stack Overflow",
+    "provider": "Stack Overflow",
+    "category": "community",
+    "url": "https://stackoverflow.com/",
+    "description": "全球最大的程式問答社群。",
+    "cost": "免費",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "community-g0v-tw",
+    "name": "g0v 零時政府",
+    "provider": "g0v",
+    "category": "community",
+    "url": "https://g0v.tw/",
+    "description": "台灣公民科技社群，定期舉辦黑客松。",
+    "cost": "免費",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "opensource-summerofcode-withgoogle-com",
+    "name": "Google Summer of Code",
+    "provider": "Google",
+    "category": "opensource",
+    "url": "https://summerofcode.withgoogle.com/",
+    "description": "貢獻者在導師帶領下參與開源專案並獲得津貼。",
+    "cost": "申請制",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "opensource-outreachy-org",
+    "name": "Outreachy",
+    "provider": "Outreachy",
+    "category": "opensource",
+    "url": "https://www.outreachy.org/",
+    "description": "提供開源與開放科學領域的帶薪實習。",
+    "cost": "申請制",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "opensource-lfx-linuxfoundation-org-tools-mentorship",
+    "name": "LFX Mentorship",
+    "provider": "Linux Foundation",
+    "category": "opensource",
+    "url": "https://lfx.linuxfoundation.org/tools/mentorship/",
+    "description": "Linux Foundation 旗下專案的導師計畫。",
+    "cost": "申請制",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "opensource-hacktoberfest-com",
+    "name": "Hacktoberfest",
+    "provider": "DigitalOcean",
+    "category": "opensource",
+    "url": "https://hacktoberfest.com/",
+    "description": "每年十月的開源貢獻活動，適合第一次發 PR。",
+    "cost": "免費",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "opensource-opensource-guide",
+    "name": "Open Source Guides",
+    "provider": "GitHub",
+    "category": "opensource",
+    "url": "https://opensource.guide/",
+    "description": "GitHub 整理的開源專案經營與貢獻指南。",
+    "cost": "免費",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "learning-learn-microsoft-com-training",
+    "name": "Microsoft Learn",
+    "provider": "Microsoft",
+    "category": "learning",
+    "url": "https://learn.microsoft.com/training/",
+    "description": "Azure、AI 與開發課程，附認證考試路徑。",
+    "cost": "免費",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "learning-cloudskillsboost-google",
+    "name": "Google Cloud Skills Boost",
+    "provider": "Google Cloud",
+    "category": "learning",
+    "url": "https://www.cloudskillsboost.google/",
+    "description": "Google Cloud 與生成式 AI 實作課程與技能徽章。",
+    "cost": "免費額度",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "learning-skillbuilder-aws",
+    "name": "AWS Skill Builder",
+    "provider": "Amazon Web Services",
+    "category": "learning",
+    "url": "https://skillbuilder.aws/",
+    "description": "AWS 官方線上課程，部分內容免費。",
+    "cost": "免費額度",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "learning-deeplearning-ai-short-courses",
+    "name": "DeepLearning.AI Short Courses",
+    "provider": "DeepLearning.AI",
+    "category": "learning",
+    "url": "https://www.deeplearning.ai/short-courses/",
+    "description": "與各大 AI 公司合作的短期實作課程。",
+    "cost": "免費",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "learning-huggingface-co-learn",
+    "name": "Hugging Face Learn",
+    "provider": "Hugging Face",
+    "category": "learning",
+    "url": "https://huggingface.co/learn",
+    "description": "LLM、Agents、擴散模型等開源課程。",
+    "cost": "免費",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "learning-freecodecamp-org",
+    "name": "freeCodeCamp",
+    "provider": "freeCodeCamp",
+    "category": "learning",
+    "url": "https://www.freecodecamp.org/",
+    "description": "免費程式課程與專案式認證。",
+    "cost": "免費",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "funding-mercatus-org-emergent-ventures",
+    "name": "Emergent Ventures",
+    "provider": "Mercatus Center",
+    "category": "funding",
+    "url": "https://www.mercatus.org/emergent-ventures",
+    "description": "支持個人創新者的獎助計畫，申請流程精簡。",
+    "cost": "申請制",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "funding-thielfellowship-org",
+    "name": "Thiel Fellowship",
+    "provider": "Thiel Foundation",
+    "category": "funding",
+    "url": "https://thielfellowship.org/",
+    "description": "資助年輕創辦人全職投入創業。",
+    "cost": "申請制",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "funding-sbir-org-tw",
+    "name": "SBIR 小型企業創新研發計畫",
+    "provider": "經濟部",
+    "category": "funding",
+    "url": "https://www.sbir.org.tw/",
+    "description": "台灣中小企業研發補助，適合本地新創。",
+    "cost": "申請制",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "funding-eic-ec-europa-eu-eic-funding-opportuniti",
+    "name": "EIC Accelerator",
+    "provider": "European Innovation Council",
+    "category": "funding",
+    "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en",
+    "description": "歐盟深科技新創的補助與股權投資（限歐盟及合作國）。",
+    "cost": "申請制",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "student-education-github-com-pack",
+    "name": "GitHub Student Developer Pack",
+    "provider": "GitHub",
+    "category": "student",
+    "url": "https://education.github.com/pack",
+    "description": "學生免費使用多種開發工具與雲端服務。",
+    "cost": "免費",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "student-azure-microsoft-com-free-students",
+    "name": "Azure for Students",
+    "provider": "Microsoft",
+    "category": "student",
+    "url": "https://azure.microsoft.com/free/students",
+    "description": "學生免信用卡取得 Azure 抵用額度。",
+    "cost": "免費額度",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "student-jetbrains-com-community-education",
+    "name": "JetBrains 教育授權",
+    "provider": "JetBrains",
+    "category": "student",
+    "url": "https://www.jetbrains.com/community/education/",
+    "description": "學生與教師免費使用 JetBrains IDE。",
+    "cost": "免費",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "student-mlh-io",
+    "name": "Major League Hacking",
+    "provider": "MLH",
+    "category": "student",
+    "url": "https://mlh.io/",
+    "description": "全球學生 hackathon 聯盟，提供賽事日曆與 Fellowship。",
+    "cost": "免費",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "student-figma-com-education",
+    "name": "Figma for Education",
+    "provider": "Figma",
+    "category": "student",
+    "url": "https://www.figma.com/education/",
+    "description": "學生與教師免費使用 Figma 專業方案。",
+    "cost": "免費",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "agent-modelcontextprotocol-io",
+    "name": "Model Context Protocol",
+    "provider": "MCP 開源專案",
+    "category": "agent",
+    "url": "https://modelcontextprotocol.io/",
+    "description": "讓 AI 應用連接工具與資料來源的開放協定。",
+    "cost": "開源",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "agent-langchain-com-langgraph",
+    "name": "LangGraph",
+    "provider": "LangChain",
+    "category": "agent",
+    "url": "https://www.langchain.com/langgraph",
+    "description": "以圖狀流程建構有狀態的多步驟 Agent。",
+    "cost": "開源",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "agent-openai-github-io-openai-agents-python",
+    "name": "OpenAI Agents SDK",
+    "provider": "OpenAI",
+    "category": "agent",
+    "url": "https://openai.github.io/openai-agents-python/",
+    "description": "輕量的多 Agent 工作流程框架。",
+    "cost": "開源",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "agent-google-github-io-adk-docs",
+    "name": "Agent Development Kit",
+    "provider": "Google",
+    "category": "agent",
+    "url": "https://google.github.io/adk-docs/",
+    "description": "Google 的開源 Agent 開發框架。",
+    "cost": "開源",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "agent-crewai-com",
+    "name": "CrewAI",
+    "provider": "CrewAI",
+    "category": "agent",
+    "url": "https://www.crewai.com/",
+    "description": "以角色分工協作的多 Agent 框架。",
+    "cost": "開源",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "agent-dify-ai",
+    "name": "Dify",
+    "provider": "LangGenius",
+    "category": "agent",
+    "url": "https://dify.ai/",
+    "description": "視覺化 LLM 應用與 Agent 工作流平台，可自架。",
+    "cost": "開源",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "exchange-websummit-com",
+    "name": "Web Summit",
+    "provider": "Web Summit",
+    "category": "exchange",
+    "url": "https://websummit.com/",
+    "description": "大型國際科技大會，設有新創展區與投資人媒合。",
+    "cost": "申請制",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "exchange-slush-org",
+    "name": "Slush",
+    "provider": "Slush",
+    "category": "exchange",
+    "url": "https://slush.org/",
+    "description": "赫爾辛基的創辦人與投資人大會。",
+    "cost": "申請制",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "exchange-innovex-com-tw",
+    "name": "InnoVEX",
+    "provider": "外貿協會",
+    "category": "exchange",
+    "url": "https://www.innovex.com.tw/",
+    "description": "COMPUTEX 期間的台灣新創展，對接國際買主與投資人。",
+    "cost": "申請制",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "exchange-meettaipei-tw",
+    "name": "Meet Taipei",
+    "provider": "Meet Taipei",
+    "category": "exchange",
+    "url": "https://meettaipei.tw/",
+    "description": "台北年度創新創業嘉年華。",
+    "cost": "申請制",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "exchange-startupislandtaiwan-com",
+    "name": "Startup Island TAIWAN",
+    "provider": "國家發展委員會",
+    "category": "exchange",
+    "url": "https://www.startupislandtaiwan.com/",
+    "description": "台灣新創國家品牌，彙整海外展會與國際交流資源。",
+    "cost": "免費",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "deploy-vercel-com",
+    "name": "Vercel",
+    "provider": "Vercel",
+    "category": "deploy",
+    "url": "https://vercel.com/",
+    "description": "前端與 Next.js 部署平台，個人方案免費。",
+    "cost": "免費額度",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "deploy-pages-cloudflare-com",
+    "name": "Cloudflare Pages",
+    "provider": "Cloudflare",
+    "category": "deploy",
+    "url": "https://pages.cloudflare.com/",
+    "description": "靜態與全端網站部署，免費方案頻寬充足。",
+    "cost": "免費額度",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "deploy-pages-github-com",
+    "name": "GitHub Pages",
+    "provider": "GitHub",
+    "category": "deploy",
+    "url": "https://pages.github.com/",
+    "description": "直接從 repo 發布靜態網站。",
+    "cost": "免費",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "deploy-netlify-com",
+    "name": "Netlify",
+    "provider": "Netlify",
+    "category": "deploy",
+    "url": "https://www.netlify.com/",
+    "description": "網站部署與表單、函式服務。",
+    "cost": "免費額度",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "deploy-supabase-com",
+    "name": "Supabase",
+    "provider": "Supabase",
+    "category": "deploy",
+    "url": "https://supabase.com/",
+    "description": "開源 Postgres 後端，含驗證與儲存。",
+    "cost": "免費額度",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "deploy-neon-com",
+    "name": "Neon",
+    "provider": "Neon",
+    "category": "deploy",
+    "url": "https://neon.com/",
+    "description": "無伺服器 Postgres，支援分支資料庫。",
+    "cost": "免費額度",
+    "verified_at": "2026-11-27"
+  },
+  {
+    "id": "deploy-firebase-google-com",
+    "name": "Firebase",
+    "provider": "Google",
+    "category": "deploy",
+    "url": "https://firebase.google.com/",
+    "description": "行動與網頁應用後端，含資料庫與驗證。",
+    "cost": "免費額度",
+    "verified_at": "2026-11-27"
+  }
+]

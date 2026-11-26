@@ -1,0 +1,57 @@
+[
+  {
+    "id": "ai-api",
+    "name": "免費 AI API 與額度",
+    "name_en": "Free AI APIs"
+  },
+  {
+    "id": "cloud",
+    "name": "雲端運算 Credits",
+    "name_en": "Cloud Credits"
+  },
+  {
+    "id": "accelerator",
+    "name": "國際創業加速器",
+    "name_en": "Accelerators"
+  },
+  {
+    "id": "community",
+    "name": "全球開發者社群",
+    "name_en": "Communities"
+  },
+  {
+    "id": "opensource",
+    "name": "開源與 GitHub 資源",
+    "name_en": "Open Source"
+  },
+  {
+    "id": "learning",
+    "name": "免費課程與認證",
+    "name_en": "Learning"
+  },
+  {
+    "id": "funding",
+    "name": "創業基金與獎助",
+    "name_en": "Funding"
+  },
+  {
+    "id": "student",
+    "name": "學生專屬資源",
+    "name_en": "Student"
+  },
+  {
+    "id": "agent",
+    "name": "AI Agent 開發工具",
+    "name_en": "AI Agent Tools"
+  },
+  {
+    "id": "exchange",
+    "name": "國際創業與技術交流",
+    "name_en": "Events & Exchange"
+  },
+  {
+    "id": "deploy",
+    "name": "免費部署與資料庫",
+    "name_en": "Deploy & Database"
+  }
+]
