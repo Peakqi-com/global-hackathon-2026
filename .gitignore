@@ -5,3 +5,5 @@ out/
 .vercel
 *.log
 next-env.d.ts
+
+.vercel

@@ -14,7 +14,7 @@
     "name": "GitHub Models",
     "provider": "GitHub",
     "category": "ai-api",
-    "url": "https://github.com/marketplace/models",
+    "url": "https://github.com/marketplace?type=models",
     "description": "在 GitHub 內比較、試用多家模型，適合原型與 hackathon 階段。",
     "cost": "免費額度",
     "verified_at": "2026-11-27"
